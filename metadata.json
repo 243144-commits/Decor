@@ -1,0 +1,6 @@
+{
+  "name": "Decor",
+  "description": "AI-powered event planning and management platform that generates personalized theme recommendations, moodboards, color palettes, decor concepts, and streamlines vendor communication with smart RFP/inquiry drafts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
